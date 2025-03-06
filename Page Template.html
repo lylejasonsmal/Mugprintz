@@ -1,0 +1,100 @@
+<html>
+
+<head>
+    <title>Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/Page Template.css" media="screen and (min-width: 1000px)">
+    <link rel="stylesheet" href="styles/Page Template Tablet.css" media="screen and (max-width: 999px)">
+    <link rel="stylesheet" href="styles/Page Template Mobile.css" media="screen and (max-width: 767px)">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/brython@3.9.5/brython.min.js"></script>
+    <link rel="icon" href="Mugprintz.png" />
+</head>
+
+<script type="text/python">
+    from browser import document
+    def toggle_menu(event):
+        btn = document["drop-down-btn"]
+        nav = document["nav-menu-mobile"]
+        if btn.text=="Menu▼":
+           nav.style.display="flex"
+           btn.text="Menu▲"
+        else:
+           nav.style.display="none"
+           btn.text="Menu▼"
+    
+    document["drop-down-btn"].bind("click", toggle_menu)
+ </script>
+
+ <header>
+    <nav>
+        <img class="logo" src="Mugprintz.png">
+        <div class="nav-menu">
+            <a href="Home.html"><button class="nav-btn">Home</button></a>
+            <a href="Products.html"><button class="nav-btn-active">Products</button></a>
+            <a href="Contact Us.html"><button class="nav-btn">Contact Us</button></a>
+            <a href="About Us.html"><button class="nav-btn">About Us</button></a>
+        </div>
+        <button id="drop-down-btn" class="order-now-btn">Menu▼</button>
+    </nav>
+    <div id="nav-menu-mobile" class="nav-menu-mobile">
+        <a href="Home.html"><button class="nav-btn">Home</button></a>
+        <a href="Products.html"><button class="nav-btn">Products</button></a>
+        <a href="Contact Us.html"><button class="nav-btn">Contact Us</button></a>
+        <a href="About Us.html"><button class="nav-btn">About Us</button></a>
+    </div>
+</header>
+
+
+
+
+<body onload="brython()">
+    <div class="panel"></div>
+</body>
+
+<footer>
+    <div class="footer-top">
+        <div class="foot-nav-menu">
+            <a href="Home.html"><button class="nav-btn">Home</button></a>
+            <a href="Products.html"><button class="nav-btn">Products</button></a>
+            <a href="Contact Us.html"><button class="nav-btn">Contact Us</button></a>
+            <a href="About Us.html"><button class="nav-btn">About Us</button></a>
+        </div>
+
+        <div class="foot-contact-details">
+            <label class="contact-details">Contact Details</label>
+            <label class="user-contact-prompt">Call Us:</label>
+            <a class="contact-details-info" href="whatsapp://send?phone=+27 72 999 6830">(+27) 72 999 6830</a>
+            <label class="user-contact-prompt">Email Us:</label>
+            <a class="contact-details-info" href="mailto:mugprintz@gmail.com">mugprintz@gmail.com</a>
+            <label class="user-contact-prompt">Connect With Us On Facebook:</label>
+            <a class="contact-details-info"
+                href="https://www.facebook.com/profile.php?id=100003782772666&mibextid=ZbWKwL">Mugprintz</a>
+        </div>
+
+        <div class="foot-location">
+            <label class="visit-us">Visit Us:</label>
+            <label class="address">123 Main Rd.</label>
+            <label class="address">Wynberg</label>
+            <label class="address">Cape Town</label>
+            <label class="address">Western Cape, South Africa</label>
+            <label class="address">7824</label>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="logo-container">
+            <img src="Mugprintz2.png" style="height: 20vh;" />
+        </div>
+
+        <div class="social-media-container">
+            <a class="fa fa-envelope-o" href="mailto:mugprintz@gmail.com"></a>
+            <a class="fa fa-whatsapp" href="whatsapp://send?phone=+27 72 999 6830"></a>
+            <a class="fa fa-facebook-square"
+                href="https://www.facebook.com/profile.php?id=100003782772666&mibextid=ZbWKwL"></a>
+        </div>
+    </div>
+</footer>
+
+</html>

@@ -1,0 +1,24 @@
+#carouselExampleIndicators.carousel.slide{
+    position: relative;
+    height: 92.5vh;
+}
+
+.carousel-item img{
+    justify-self: center;
+    max-height: 92.5vh;
+    max-width: 92.5vh;
+}
+.carousel-control-next,
+.carousel-control-prev{
+    filter: invert(100%);
+}
+
+.carousel-indicators{
+    filter: invert(100%);
+}
+
+.info-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

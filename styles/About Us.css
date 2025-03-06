@@ -1,0 +1,42 @@
+body {
+    background: #141414;
+}
+
+.description-panel {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-items: center;
+}
+
+#rev-panel {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.length-wise-img {
+    width: 40vw;
+    height: auto;
+    border-radius: 25px;
+}
+
+.txt-area {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height: 50vh;
+    color: white;
+    background: #141414;
+}
+
+.txt-description {
+    align-items: center;
+    justify-items: center;
+    max-width: 40vw;
+}
+
+#sa-flag{
+    background: white;
+}

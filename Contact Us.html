@@ -1,0 +1,125 @@
+<html>
+
+<head>
+    <title>Contact Us</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/Page Template.css" media="screen and (min-width: 1000px)">
+    <link rel="stylesheet" href="styles/Page Template Tablet.css" media="screen and (max-width: 999px)">
+    <link rel="stylesheet" href="styles/Page Template Mobile.css" media="screen and (max-width: 767px)">
+    <link rel="stylesheet" href="styles/Contact Us.css" media="screen and (min-width: 768px)">
+    <link rel="stylesheet" href="styles/Contact Us Mobile.css" media="screen and (max-width: 767px)">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/brython@3.9.5/brython.min.js"></script>
+    <link rel="icon" href="Mugprintz.png" />
+</head>
+
+<script type="text/python">
+    from browser import document
+    def toggle_menu(event):
+        btn = document["drop-down-btn"]
+        nav = document["nav-menu-mobile"]
+        if btn.text=="Menu▼":
+           nav.style.display="flex"
+           btn.text="Menu▲"
+        else:
+           nav.style.display="none"
+           btn.text="Menu▼"
+    
+    document["drop-down-btn"].bind("click", toggle_menu)
+ </script>
+
+<header>
+    <nav>
+        <img class="logo" src="Mugprintz.png">
+        <div id="nav-menu" class="nav-menu">
+            <a href="Home.html"><button class="nav-btn">Home</button></a>
+            <a href="Products.html"><button class="nav-btn">Products</button></a>
+            <a href="Contact Us.html"><button class="nav-btn-active">Contact Us</button></a>
+            <a href="About Us.html"><button class="nav-btn">About Us</button></a>
+        </div>
+        <button id="drop-down-btn" class="order-now-btn">Menu▼</button>
+    </nav>
+    <div id="nav-menu-mobile" class="nav-menu-mobile">
+        <a href="Home.html"><button class="nav-btn">Home</button></a>
+        <a href="Products.html"><button class="nav-btn">Products</button></a>
+        <a href="Contact Us.html"><button class="nav-btn">Contact Us</button></a>
+        <a href="About Us.html"><button class="nav-btn">About Us</button></a>
+    </div>
+</header>
+
+<body onload="brython()">
+    <div class="panel"></div>
+
+    <div class="contact-panel">
+        <div class="whatsapp-panel">
+            <label class="heading">Send Us A WhatsApp</label>
+            <label class="message">We'd love to your ideas to life!</label>
+            <a href="whatsapp://send?phone=+27 72 999 6830"><button class="whatsapp-button">Message Us</button></a>
+        </div>
+
+        <div class="email-panel">
+            <label class="heading">Send Us A Email</label>
+            <label class="message">We are eagerly waiting to assist you, as our valued customer.</label>
+            <a href="mailto:mugprintz@gmail.com"><button class="email-button">Email Us</button></a>
+        </div>
+    </div>
+    <div class="mapEmbed">
+        <div class="body-container" class="bodyLocation">
+            <p class="message"><strong>Location</strong></br>We are located in Wynberg Centre, 123 Main Road, Wynberg.
+                Our store
+                situated between the escalators.</p>
+        </div>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3307.4523026988504!2d18.469432799999996!3d-34.0065992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1dcc42fc9f5f8705%3A0xea3284b327faabb!2sWynberg%20Centre%2C%20123%20Main%20Rd%2C%20Wynberg%2C%20Cape%20Town%2C%207800!5e0!3m2!1sen!2sza!4v1711226114668!5m2!1sen!2sza"
+            width="80%" height="400" allowfullscreen="true" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</body>
+
+<footer>
+    <div class="footer-top">
+        <div class="foot-nav-menu">
+            <a href="Home.html"><button class="nav-btn">Home</button></a>
+            <a href="Products.html"><button class="nav-btn">Products</button></a>
+            <a href="Contact Us.html"><button class="nav-btn-active">Contact Us</button></a>
+            <a href="About Us.html"><button class="nav-btn">About Us</button></a>
+        </div>
+
+        <div class="foot-contact-details">
+            <label class="contact-details">Contact Details</label>
+            <label class="user-contact-prompt">Call Us:</label>
+            <a class="contact-details-info" href="whatsapp://send?phone=+27 72 999 6830">(+27) 72 999 6830</a>
+            <label class="user-contact-prompt">Email Us:</label>
+            <a class="contact-details-info" href="mailto:mugprintz@gmail.com">mugprintz@gmail.com</a>
+            <label class="user-contact-prompt">Connect With Us On Facebook:</label>
+            <a class="contact-details-info"
+                href="https://www.facebook.com/profile.php?id=100003782772666&mibextid=ZbWKwL">Mugprintz</a>
+        </div>
+
+        <div class="foot-location">
+            <label class="visit-us">Visit Us:</label>
+            <label class="address">123 Main Rd.</label>
+            <label class="address">Wynberg</label>
+            <label class="address">Cape Town</label>
+            <label class="address">Western Cape, South Africa</label>
+            <label class="address">7824</label>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="logo-container">
+            <img src="Mugprintz2.png" style="height: 20vh;" />
+        </div>
+
+        <div class="social-media-container">
+            <a class="fa fa-envelope-o" href="mailto:mugprintz@gmail.com"></a>
+            <a class="fa fa-whatsapp" href="whatsapp://send?phone=+27 72 999 6830"></a>
+            <a class="fa fa-facebook-square"
+                href="https://www.facebook.com/profile.php?id=100003782772666&mibextid=ZbWKwL"></a>
+        </div>
+    </div>
+</footer>
+
+</html>

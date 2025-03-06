@@ -1,0 +1,36 @@
+.product-category {
+    margin-left: 7.5vw;
+}
+
+.product-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.product-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 24vh;
+    width: 25vw;
+    border: 0.2vh solid #141414;
+    border-radius: 10%;
+    padding: 2vh;
+    margin: 1vh;
+}
+
+.product-image {
+    max-height: 14vh;
+    min-width: 20vw;
+    border-radius: 10%;
+}
+
+.product-description {
+    text-align: center;
+    color: #141414;
+    max-width: 20vw;
+}
